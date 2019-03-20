@@ -1,0 +1,1 @@
+![test](file:///C:/Users/w.tarasov/Desktop/test.jpg)
